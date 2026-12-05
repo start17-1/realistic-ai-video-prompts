@@ -1,2 +1,61 @@
-# realistic-ai-video-prompts
-A practical method for realistic AI video prompts: concrete detail, imperfection, constraints.
+# Realistic AI Video Prompts
+
+> **中文简介：** 一套让 AI 生成视频摆脱"塑料感"的实操提示词方法。核心只有一句：真实感来自具体的物理细节、主动加入的不完美、和明确的约束，而不是形容词和"8K 大片感"之类的精修词。方法全文见 [METHOD.md](METHOD.md)，三个完整示例见 [examples/](examples/)。
+
+A practical method for writing text-to-video prompts that don't look AI-generated.
+
+Most AI video looks fake for a boring reason: the prompt asked for it. Words like *8K, HDR, cinematic, breathtaking, masterpiece* instruct the model to produce a polished render. Real footage is never polished — it has a camera somewhere specific, light from one direction, worn surfaces, and things slightly out of place. This repository documents a writing method, distilled from the author's own generations (including one he rejected as "好假" — "it feels fake"), for asking for *that* instead.
+
+## The formula
+
+**Realism = concrete physical detail + imperfection + constraints**
+**Fakeness = stacked adjectives + polish words**
+
+## Structure — six steps, in order
+
+1. **Overview** — one sentence: duration, aspect ratio, one take or cuts, point of view, subject.
+2. **Camera** — position, height, movement, lens feel. Somewhere a person could physically stand.
+3. **Timeline** — segment the clip (0–3s / 3–5s / 5–10s); one main change per segment.
+4. **Subject** — verifiable detail (material, wear, texture); actions, not emotion adjectives.
+5. **Light** — source and direction only. Plus one line of ambient sound.
+6. **Constraints** — what must *not* appear. Constraints outperform praise.
+
+Full method: [METHOD.md](METHOD.md)
+
+## Three rules
+
+1. **Halve the adjectives, double the concrete nouns.** Not "a majestic mountain" but "steep dark-grey rock faces, visible strata, snow sitting in the gullies".
+2. **Add flaws on purpose.** Skin texture, worn clothing, hair blown loose, uneven light, a focus pull that misses and recovers.
+3. **One acting subject per segment.** Big events queue on the timeline; they don't happen simultaneously.
+
+## Case study: same author, two prompts, opposite results
+
+**Worked — a train exits a tunnel into an alpine valley.** The prompt named a physical camera position (front window, cab height), segmented the timeline around a physical event (the exposure spike at the tunnel exit), placed snow only where snow actually stays (shaded gullies), and banned cinematic grading. The author kept this one.
+
+![Frame from the train generation](assets/train-alps-1.jpg)
+![Frame from the train generation](assets/train-alps-2.jpg)
+
+**Failed — the Tibetan plateau at golden hour.** The prompt stacked `8K HDR`, `fine-art`, `breathtaking`, and gave the subject a "pure, radiant smile". No camera, no timeline, no flaws. The author's verdict: "感觉好假" — it feels fake. [Example 02](examples/02-tibetan-plateau.md) annotates the failure phrase by phrase and rewrites the same scene with this method.
+
+## Examples
+
+| # | File | What it shows |
+|---|---|---|
+| 01 | [Train → Alps, one take](examples/01-train-alps-one-take.md) | The success case, written in the method's structure |
+| 02 | [Tibetan plateau](examples/02-tibetan-plateau.md) | The failure case, annotated, plus a full rewrite |
+| 03 | [Iwai-style dusk](examples/03-iwai-dusk-street.md) | Two shots designed to cut together: a suburban street at dusk and an empty train-window shot, in the style of Shunji Iwai's films |
+
+The example prompts are representative prompts written with this method, in the method's structure — they are teaching artifacts, not verbatim generation logs.
+
+Frames from the Iwai-style street shot:
+
+![Frame from the Iwai-style street generation](assets/iwai-street-1.jpg)
+![Frame from the Iwai-style street generation](assets/iwai-street-2.jpg)
+
+## Author
+
+Li Zicheng — written from hands-on generation work: prompting, watching the result fail, and figuring out which words caused it.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
