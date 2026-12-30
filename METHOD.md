@@ -67,5 +67,11 @@ Full worked versions of both, plus an Iwai-style pair of shots, are in [`example
 - [docs/segmented-packages.md](docs/segmented-packages.md) — 分段包：3×15s / 4×15s structure, zero meta-annotations, requirement audits
 - [docs/product-and-presenter.md](docs/product-and-presenter.md) — 产品与主持人：named defects, first-frame checks, batch differentiation
 - [docs/professional-terms.md](docs/professional-terms.md) — 专业术语表：glossary with Chinese glosses, and the warning against stacking terms
+- [docs/faq.md](docs/faq.md) — 常见问题：measurements ignored, face drift, changed lines, segmenting, first frames
+- [examples/06-product-hero.md](examples/06-product-hero.md) — 产品特写示例：unlabeled bottle, translucency, fingertip tap
+- [tools/README.md](tools/README.md) — 工具：check_dialogue.py 台词逐字核对，prompt_lint.py 提示词体检
 - [templates/segment-package-template.md](templates/segment-package-template.md) — 可复制的分段包模板
+- [templates/walking-sales-talk-template.md](templates/walking-sales-talk-template.md) — 边走边录口播模板
+- [templates/fixed-camera-template.md](templates/fixed-camera-template.md) — 固定机位模板
+- [templates/product-hero-template.md](templates/product-hero-template.md) — 产品特写模板
 - [checklist.md](checklist.md) — 交付前检查清单

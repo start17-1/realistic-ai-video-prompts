@@ -1,6 +1,6 @@
 # Realistic AI Video Prompts
 
-> **中文简介：** 一套让 AI 生成视频摆脱"塑料感"的实操提示词方法。核心只有一句：真实感来自具体的物理细节、主动加入的不完美、和明确的约束，而不是形容词和"8K 大片感"之类的精修词。方法全文见 [METHOD.md](METHOD.md)，五个完整示例见 [examples/](examples/)，进阶文档见 [docs/](docs/)，交付前清单见 [checklist.md](checklist.md)。
+> **中文简介：** 一套让 AI 生成视频摆脱"塑料感"的实操提示词方法。核心只有一句：真实感来自具体的物理细节、主动加入的不完美、和明确的约束，而不是形容词和"8K 大片感"之类的精修词。方法全文见 [METHOD.md](METHOD.md)，六个完整示例见 [examples/](examples/)，进阶文档见 [docs/](docs/)，可直接用的工具见 [tools/](tools/)，模板见 [templates/](templates/)，交付前清单见 [checklist.md](checklist.md)。
 
 A practical method for writing text-to-video prompts that don't look AI-generated.
 
@@ -18,8 +18,13 @@ Most AI video looks fake for a boring reason: the prompt asked for it. Words lik
 - [docs/segmented-packages.md](docs/segmented-packages.md) — 3×15s / 4×15s packages, reference images, requirement audits （分段提示词包）
 - [docs/product-and-presenter.md](docs/product-and-presenter.md) — named defects, first-frame checks, text/logos in post, batch differentiation （产品与主持人）
 - [docs/professional-terms.md](docs/professional-terms.md) — camera/lighting/performance glossary with Chinese glosses （专业术语表）
-- [examples/](examples/) — five worked examples, success and failure annotated （五个示例）
+- [docs/faq.md](docs/faq.md) — measurements ignored, face drift, changed lines, English vs Chinese, segmenting, first frames （常见问题）
+- [examples/](examples/) — six worked examples, success and failure annotated （六个示例）
+- [tools/](tools/) — runnable checks: [check_dialogue.py](tools/check_dialogue.py) verifies script lines verbatim, [prompt_lint.py](tools/prompt_lint.py) lints a prompt for polish words and missing camera/constraints （可直接用的工具）
 - [templates/segment-package-template.md](templates/segment-package-template.md) — copy-ready bilingual segment package template （分段包模板）
+- [templates/walking-sales-talk-template.md](templates/walking-sales-talk-template.md) — walking presenter, camera dollying backward （边走边录口播模板）
+- [templates/fixed-camera-template.md](templates/fixed-camera-template.md) — locked-off camera, movement banned twice （固定机位模板）
+- [templates/product-hero-template.md](templates/product-hero-template.md) — product toward the lens, material does the selling （产品特写模板）
 - [checklist.md](checklist.md) — pre-delivery checklist （交付前检查清单）
 
 ## Structure — six steps, in order
@@ -57,6 +62,7 @@ Full method: [METHOD.md](METHOD.md)
 | 03 | [Iwai-style dusk](examples/03-iwai-dusk-street.md) | Two shots designed to cut together: a suburban street at dusk and an empty train-window shot, in the style of Shunji Iwai's films |
 | 04 | [Walking sales talk](examples/04-walking-sales-talk.md) | A presenter walks toward camera through an outdoor farm, holding an unlabeled bottle; 3×15s segmented package with locked dialogue |
 | 05 | [Fixed camera](examples/05-fixed-camera.md) | “Do not move the camera”: locked-off shot, movement banned in body and negative prompt, subject moves inside the frame |
+| 06 | [Product hero](examples/06-product-hero.md) | Unlabeled bottle raised to the lens, red liquid translucent in daylight, fingertip tap, named defects banned twice |
 
 The example prompts are representative prompts written with this method, in the method's structure — they are teaching artifacts, not verbatim generation logs.
 
