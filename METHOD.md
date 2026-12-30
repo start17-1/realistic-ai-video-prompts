@@ -58,3 +58,14 @@ Full worked versions of both, plus an Iwai-style pair of shots, are in [`example
 
 - 列车条（满意）：赢在摄影机位置具体、时间轴分段、视差/震动等物理词、无精修词。
 - 西藏条（评"好假"）：输在 8k/HDR/fine-art/纯净笑容等精修与形容词堆砌，人物太干净。
+
+---
+
+## Further reading / 进阶阅读
+
+- [docs/dialogue-locking.md](docs/dialogue-locking.md) — 台词锁定：time-slot locking, plain-word constraints, verbatim diffs
+- [docs/segmented-packages.md](docs/segmented-packages.md) — 分段包：3×15s / 4×15s structure, zero meta-annotations, requirement audits
+- [docs/product-and-presenter.md](docs/product-and-presenter.md) — 产品与主持人：named defects, first-frame checks, batch differentiation
+- [docs/professional-terms.md](docs/professional-terms.md) — 专业术语表：glossary with Chinese glosses, and the warning against stacking terms
+- [templates/segment-package-template.md](templates/segment-package-template.md) — 可复制的分段包模板
+- [checklist.md](checklist.md) — 交付前检查清单

@@ -1,6 +1,6 @@
 # Realistic AI Video Prompts
 
-> **中文简介：** 一套让 AI 生成视频摆脱"塑料感"的实操提示词方法。核心只有一句：真实感来自具体的物理细节、主动加入的不完美、和明确的约束，而不是形容词和"8K 大片感"之类的精修词。方法全文见 [METHOD.md](METHOD.md)，三个完整示例见 [examples/](examples/)。
+> **中文简介：** 一套让 AI 生成视频摆脱"塑料感"的实操提示词方法。核心只有一句：真实感来自具体的物理细节、主动加入的不完美、和明确的约束，而不是形容词和"8K 大片感"之类的精修词。方法全文见 [METHOD.md](METHOD.md)，五个完整示例见 [examples/](examples/)，进阶文档见 [docs/](docs/)，交付前清单见 [checklist.md](checklist.md)。
 
 A practical method for writing text-to-video prompts that don't look AI-generated.
 
@@ -10,6 +10,17 @@ Most AI video looks fake for a boring reason: the prompt asked for it. Words lik
 
 **Realism = concrete physical detail + imperfection + constraints**
 **Fakeness = stacked adjectives + polish words**
+
+## Repository map
+
+- [METHOD.md](METHOD.md) — the core method: formula, six-step structure, three rules （方法原文）
+- [docs/dialogue-locking.md](docs/dialogue-locking.md) — locking spoken lines to time slots, verbatim checks （台词锁定）
+- [docs/segmented-packages.md](docs/segmented-packages.md) — 3×15s / 4×15s packages, reference images, requirement audits （分段提示词包）
+- [docs/product-and-presenter.md](docs/product-and-presenter.md) — named defects, first-frame checks, text/logos in post, batch differentiation （产品与主持人）
+- [docs/professional-terms.md](docs/professional-terms.md) — camera/lighting/performance glossary with Chinese glosses （专业术语表）
+- [examples/](examples/) — five worked examples, success and failure annotated （五个示例）
+- [templates/segment-package-template.md](templates/segment-package-template.md) — copy-ready bilingual segment package template （分段包模板）
+- [checklist.md](checklist.md) — pre-delivery checklist （交付前检查清单）
 
 ## Structure — six steps, in order
 
@@ -44,6 +55,8 @@ Full method: [METHOD.md](METHOD.md)
 | 01 | [Train → Alps, one take](examples/01-train-alps-one-take.md) | The success case, written in the method's structure |
 | 02 | [Tibetan plateau](examples/02-tibetan-plateau.md) | The failure case, annotated, plus a full rewrite |
 | 03 | [Iwai-style dusk](examples/03-iwai-dusk-street.md) | Two shots designed to cut together: a suburban street at dusk and an empty train-window shot, in the style of Shunji Iwai's films |
+| 04 | [Walking sales talk](examples/04-walking-sales-talk.md) | A presenter walks toward camera through an outdoor farm, holding an unlabeled bottle; 3×15s segmented package with locked dialogue |
+| 05 | [Fixed camera](examples/05-fixed-camera.md) | “Do not move the camera”: locked-off shot, movement banned in body and negative prompt, subject moves inside the frame |
 
 The example prompts are representative prompts written with this method, in the method's structure — they are teaching artifacts, not verbatim generation logs.
 
